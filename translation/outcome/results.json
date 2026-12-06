@@ -1,0 +1,87 @@
+{
+  "1.0.0": {
+    "at": "2026-12-04",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 0.33
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [],
+    "history": [
+      {
+        "at": "2026-12-04T10:14:05",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "agent-plan",
+        "run": "r_81a010ba59",
+        "secs": 0.1
+      },
+      {
+        "at": "2026-12-04T17:59:12",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "agent-plan",
+        "run": "r_d34463c85a",
+        "secs": 0.39
+      },
+      {
+        "at": "2026-12-04T17:59:12",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "agent-plan",
+        "run": "r_490450a5ad",
+        "secs": 0.39
+      },
+      {
+        "at": "2026-12-04T17:59:13",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "agent-plan",
+        "run": "r_d34209a936",
+        "secs": 0.51
+      },
+      {
+        "at": "2026-12-04T18:11:15",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "agent-plan",
+        "run": "r_74ce79f692",
+        "secs": 0.2
+      },
+      {
+        "at": "2026-12-04T18:11:16",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "agent-plan",
+        "run": "r_5b9da0e5af",
+        "secs": 0.52
+      },
+      {
+        "at": "2026-12-04T18:11:16",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "agent-plan",
+        "run": "r_240a2ca440",
+        "secs": 0.23
+      }
+    ],
+    "inputs": "default",
+    "ok": true,
+    "passed": 2,
+    "reliability": {
+      "ok": 7,
+      "total": 7
+    },
+    "route": "agent-plan",
+    "run": "r_240a2ca440",
+    "secs": 0.23,
+    "total": 2
+  }
+}

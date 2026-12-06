@@ -1,0 +1,7 @@
+checks:
+  - name: build
+    run: "mkdir -p outcome/out && python3 code/build_reader.py outcome/fixtures/book.txt outcome/out/reader.html --title 'Test Book'"
+    expect_stdout: "3 chapters"
+  - name: page-valid
+    run: "grep -q 'localStorage' outcome/out/reader.html && ! grep -q 'https://' outcome/out/reader.html && echo ok"
+    expect_stdout: "ok"

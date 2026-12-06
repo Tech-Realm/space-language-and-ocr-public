@@ -1,0 +1,7 @@
+checks:
+  - name: good-passes
+    run: "python3 code/i18n_check.py outcome/fixtures/en.json outcome/fixtures/es-good.json --glossary outcome/fixtures/glossary.json --allow-same appTitle"
+    expect_stdout: "0 error"
+  - name: bad-fails
+    run: "python3 code/i18n_check.py outcome/fixtures/en.json outcome/fixtures/es-bad.json --glossary outcome/fixtures/glossary.json --allow-same appTitle"
+    expect_exit: 1

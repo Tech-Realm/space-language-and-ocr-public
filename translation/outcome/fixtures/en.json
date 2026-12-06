@@ -1,0 +1,7 @@
+{
+  "appTitle": "Reform",
+  "hello": "Hello {name}",
+  "shotGuardHint": "Shot Guard checks your photo",
+  "@hello": {"placeholders": {"name": {}}},
+  "items": "%d items"
+}

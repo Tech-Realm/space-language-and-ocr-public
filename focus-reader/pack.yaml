@@ -1,0 +1,28 @@
+name: focus-reader
+version: 1.0.0
+category: documents-research
+summary: "ADHD-friendly local book reader: bionic bold, line focus, pace mode, highlights + notes, from a PDF or text file."
+needs: {env: [], tools: [python3, pdftotext]}
+tested_with: [claude-opus-4]
+license: MIT
+rights: "Our own spec and code, MIT"
+status: tested
+proven: true
+public_candidate: true
+routes:
+  - id: local
+    cost: local
+    needs: {tools: [python3, pdftotext], env: []}
+    note: "follow spec/SPEC.md; run code/ on this machine"
+level: L0
+outcome_id: "focus-reader"
+outcome: "ADHD-friendly local book reader: bionic bold, line focus, pace mode, highlights + notes, from a PDF or text file."
+inputs: "see spec/SPEC.md Steps"
+tools: "python3, pdftotext"
+compute: own
+domain_knowledge: "spec/SPEC.md + spec/source.md"
+evidence: "none yet"
+compatibility: "macOS 15+ (author machine); others untested"
+paid_required: false
+own_route: local
+authored_by: agent:content
