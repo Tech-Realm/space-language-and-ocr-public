@@ -19,12 +19,12 @@ Goal: Turn a book into one offline HTML page that keeps attention on one line at
 
 ### translation 1.0.0
 
-Translate UI strings, documents and forms: agent on our plan first, homelab endpoint next, then MT APIs; placeholder/glossary checker.
+Translate UI strings, documents and forms: agent on our plan first, our own ML endpoint next, then MT APIs; placeholder/glossary checker.
 
 Goal: Correct translations that keep placeholders, product terms and right-to-left layout intact, without paying per call when a plan or our hardware can do it.
 
 - path: `translation/`
-- keys: HOMELAB_ML_URL
+- keys: ML_SERVER_URL
 - tools: python3
 - tested with: claude-opus-4
 - checks: L2 test-verified · 2/2 via agent-plan · reliability 7/7

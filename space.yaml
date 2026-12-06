@@ -6,4 +6,4 @@ visibility: public-approved
 owner: waleed
 description: "Public packs from the language-and-ocr space: 2 complete public packs."
 license: MIT
-env: [HOMELAB_ML_URL]
+env: [ML_SERVER_URL]

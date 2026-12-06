@@ -1,8 +1,8 @@
 name: translation
 version: 1.0.0
 category: documents-research
-summary: "Translate UI strings, documents and forms: agent on our plan first, homelab endpoint next, then MT APIs; placeholder/glossary checker."
-needs: {env: [HOMELAB_ML_URL], tools: [python3]}
+summary: "Translate UI strings, documents and forms: agent on our plan first, our own ML endpoint next, then MT APIs; placeholder/glossary checker."
+needs: {env: [ML_SERVER_URL], tools: [python3]}
 tested_with: [claude-opus-4]
 license: MIT
 rights: "Our own spec and code, MIT"
@@ -10,9 +10,9 @@ status: tested
 proven: true
 public_candidate: true
 routes:
-  - id: homelab-translate
+  - id: own-translate
     cost: local
-    needs: {tools: [curl], env: [HOMELAB_ML_URL], machine: t430}
+    needs: {tools: [curl], env: [ML_SERVER_URL], machine: t430}
     note: "POST /translate {text, src, tgt}"
   - id: agent-plan
     cost: subscription
@@ -24,7 +24,7 @@ routes:
     note: "Google Translate / MyMemory; last fallback, slow (5-20 s) per reform-app-redesign.md"
 level: L0
 outcome_id: "translation"
-outcome: "Translate UI strings, documents and forms: agent on our plan first, homelab endpoint next, then MT APIs; placeholder/glossary checker."
+outcome: "Translate UI strings, documents and forms: agent on our plan first, our own ML endpoint next, then MT APIs; placeholder/glossary checker."
 inputs: "see spec/SPEC.md Steps"
 tools: "python3"
 compute: own
@@ -32,5 +32,5 @@ domain_knowledge: "spec/SPEC.md + spec/source.md"
 evidence: "none yet"
 compatibility: "macOS 15+ (author machine); others untested"
 paid_required: false
-own_route: homelab-translate
+own_route: own-translate
 authored_by: agent:content

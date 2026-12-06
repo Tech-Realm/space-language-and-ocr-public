@@ -8,7 +8,7 @@ Correct translations that keep placeholders, product terms and right-to-left lay
 
 1. Extract strings into JSON/ARB (Flutter gen-l10n: one ARB per locale).
 2. Translate with the agent on our Claude/Codex plan in batches of ~100 keys, giving the glossary (product names stay as is).
-3. Or use the homelab `/translate` endpoint for bulk; MT APIs (Google/MyMemory) only as last fallback (slow 5-20 s, can fail on new strings).
+3. Or use our own ML server's `/translate` endpoint for bulk; MT APIs (Google/MyMemory) only as last fallback (slow 5-20 s, can fail on new strings).
 4. `python3 code/i18n_check.py en.json es.json --glossary glossary.json` must pass (keys, placeholders, untranslated, glossary).
 5. RTL locales (ar, ur): check layout in the app; mirror icons where needed.
 6. Have a native speaker skim legal/medical text; mark machine-translated content where required.
