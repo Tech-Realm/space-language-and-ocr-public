@@ -12,8 +12,8 @@ public_candidate: true
 routes:
   - id: own-translate
     cost: local
-    needs: {tools: [curl], env: [ML_SERVER_URL], machine: t430}
-    note: "POST /translate {text, src, tgt}"
+    needs: {tools: [curl], env: [ML_SERVER_URL], machine: own-gpu}
+    note: "optional: set ML_SERVER_URL to your own translation server; POST /translate {text, src, tgt}"
   - id: agent-plan
     cost: subscription
     needs: {tools: [], env: []}

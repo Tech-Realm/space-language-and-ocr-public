@@ -1,9 +1,9 @@
 {
   "1.0.0": {
-    "at": "2026-12-04",
+    "at": "2026-12-06",
     "cost": {
       "api_usd": null,
-      "compute_secs_avg": 0.33
+      "compute_secs_avg": 0.3
     },
     "env": "darwin-a8f040c2",
     "failed": [],
@@ -70,18 +70,27 @@
         "route": "agent-plan",
         "run": "r_240a2ca440",
         "secs": 0.23
+      },
+      {
+        "at": "2026-12-06T16:24:35",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "agent-plan",
+        "run": "r_cfbe2c0712",
+        "secs": 0.09
       }
     ],
     "inputs": "default",
     "ok": true,
     "passed": 2,
     "reliability": {
-      "ok": 7,
-      "total": 7
+      "ok": 8,
+      "total": 8
     },
     "route": "agent-plan",
-    "run": "r_240a2ca440",
-    "secs": 0.23,
+    "run": "r_cfbe2c0712",
+    "secs": 0.09,
     "total": 2
   }
 }
